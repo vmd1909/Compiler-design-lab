@@ -1,0 +1,20 @@
+# FLEX/BISON generated files
+lex.yy.c
+*.tab.c
+*.tab.h
+
+# Compiled executables
+*.exe
+*.out
+
+# Object files
+*.o
+
+# Temporary/input files
+*.tmp
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db

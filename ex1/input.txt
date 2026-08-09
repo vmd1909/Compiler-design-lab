@@ -1,0 +1,6 @@
+int a = 10;
+int b = a + 20;
+
+// This is a comment
+
+a = b * 2;
